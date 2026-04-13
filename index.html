@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAN MUN. - Photography</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-content">
+                <div class="logo">
+                    <h1>DAN<br>MUN<span class="dot">.</span></h1>
+                </div>
+                <div class="info">
+                    <p class="info-line">Daniel Munoz</p>
+                    <p class="info-line">Photographer / Filmmaker</p>
+                    <p class="info-line">Based in</p>
+                    <p class="info-line">Austin, TX, USA</p>
+                </div>
+                <nav class="nav">
+                    <a href="#" class="nav-link active">Photos</a>
+                    <a href="#" class="nav-link">Videos</a>
+                    <a href="#" class="nav-link">Weddings/Features</a>
+                    <a href="#" class="nav-link">Short Media</a>
+                    <a href="#" class="nav-link">About</a>
+                    <a href="#" class="nav-link">Contact</a>
+                </nav>
+                <div class="social">
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-vimeo-v"></i></a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Gallery Grid -->
+        <main class="gallery">
+            <div class="gallery-grid">
+                <!-- Row 1-2: Top half -->
+                <!-- 1. Brown tone - large left block -->
+                <div class="gallery-item item-1">
+                    <img src="https://picsum.photos/seed/brownwall/800/800" alt="Photo 1">
+                </div>
+
+                <!-- 2. Camel/tan - top center-left small block -->
+                <div class="gallery-item item-2">
+                    <img src="https://picsum.photos/seed/camelsand/600/400" alt="Photo 2">
+                </div>
+
+                <!-- 3. Peach/cream - center wide block -->
+                <div class="gallery-item item-3">
+                    <img src="https://picsum.photos/seed/peachcream/900/400" alt="Photo 3">
+                </div>
+
+                <!-- 4. Dark olive green - top center-right -->
+                <div class="gallery-item item-4">
+                    <img src="https://picsum.photos/seed/darkforest/500/400" alt="Photo 4">
+                </div>
+
+                <!-- 5. Dark charcoal - tall right block top -->
+                <div class="gallery-item item-5">
+                    <img src="https://picsum.photos/seed/darknight/700/800" alt="Photo 5">
+                </div>
+
+                <!-- Row 3-4: Bottom half -->
+                <!-- 6. B&W portrait - bottom left -->
+                <div class="gallery-item item-6">
+                    <img src="https://picsum.photos/seed/bwportrait/500/700" alt="Photo 6">
+                </div>
+
+                <!-- 7. Girl in nature -->
+                <div class="gallery-item item-7">
+                    <img src="https://picsum.photos/seed/girlnature/600/700" alt="Photo 7">
+                </div>
+
+                <!-- 8. Plants/foliage -->
+                <div class="gallery-item item-8">
+                    <img src="https://picsum.photos/seed/greenplants/800/700" alt="Photo 8">
+                </div>
+
+                <!-- 9. Dark navy - bottom right -->
+                <div class="gallery-item item-9">
+                    <img src="https://picsum.photos/seed/navydark/600/700" alt="Photo 9">
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightbox-close">&times;</button>
+        <button class="lightbox-nav lightbox-prev" id="lightbox-prev">&#10094;</button>
+        <button class="lightbox-nav lightbox-next" id="lightbox-next">&#10095;</button>
+        <img src="" alt="Lightbox" id="lightbox-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,280 @@
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background: #fff;
+    overflow: hidden;
+}
+
+/* Container */
+.container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 190px;
+    min-width: 190px;
+    background: #fff;
+    padding: 28px 22px;
+    display: flex;
+    flex-direction: column;
+    z-index: 10;
+}
+
+.sidebar-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.logo h1 {
+    font-size: 36px;
+    font-weight: 900;
+    line-height: 0.92;
+    letter-spacing: -1px;
+    color: #1a1a1a;
+    text-transform: uppercase;
+    margin-bottom: 2px;
+}
+
+.logo .dot {
+    color: #c43e4a;
+}
+
+.info {
+    margin-top: 14px;
+    margin-bottom: 28px;
+}
+
+.info-line {
+    font-size: 7.5px;
+    color: #777;
+    line-height: 1.55;
+    letter-spacing: 0.2px;
+}
+
+/* Navigation */
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.nav-link {
+    font-size: 9.5px;
+    color: #444;
+    text-decoration: none;
+    padding: 3px 0;
+    transition: color 0.2s;
+    letter-spacing: 0.2px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #c43e4a;
+}
+
+.nav-link::before {
+    content: '\203A';
+    margin-right: 5px;
+    font-size: 11px;
+    color: #aaa;
+    font-weight: bold;
+}
+
+.nav-link:hover::before,
+.nav-link.active::before {
+    color: #c43e4a;
+}
+
+/* Social */
+.social {
+    margin-top: auto;
+    display: flex;
+    gap: 8px;
+    padding-top: 20px;
+}
+
+.social-link {
+    color: #444;
+    font-size: 12px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.social-link:hover {
+    color: #c43e4a;
+}
+
+/* Gallery */
+.gallery {
+    flex: 1;
+    overflow: hidden;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 2fr 1.2fr 1.5fr 1fr 0.8fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    gap: 3px;
+    height: 100vh;
+    width: 100%;
+}
+
+/* Gallery Items */
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+/* Grid placement - Top half */
+
+/* 1. Brown - tall left */
+.item-1 {
+    grid-column: 1 / 2;
+    grid-row: 1 / 3;
+}
+
+/* 2. Camel/tan - top center-left */
+.item-2 {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+}
+
+/* 3. Peach/cream - spans under camel & green */
+.item-3 {
+    grid-column: 2 / 4;
+    grid-row: 2 / 3;
+}
+
+/* 4. Dark green - top center-right */
+.item-4 {
+    grid-column: 3 / 4;
+    grid-row: 1 / 2;
+}
+
+/* 5. Dark charcoal - tall right */
+.item-5 {
+    grid-column: 4 / 6;
+    grid-row: 1 / 3;
+}
+
+/* Grid placement - Bottom half */
+
+/* 6. B&W portrait - bottom left */
+.item-6 {
+    grid-column: 1 / 2;
+    grid-row: 3 / 5;
+}
+
+/* 7. Girl in nature */
+.item-7 {
+    grid-column: 2 / 3;
+    grid-row: 3 / 5;
+}
+
+/* 8. Plants/foliage */
+.item-8 {
+    grid-column: 3 / 4;
+    grid-row: 3 / 5;
+}
+
+/* 9. Dark navy - bottom right */
+.item-9 {
+    grid-column: 4 / 6;
+    grid-row: 3 / 5;
+}
+
+/* Lightbox */
+.lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.92);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 85%;
+    max-height: 85vh;
+    object-fit: contain;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 36px;
+    color: #fff;
+    cursor: pointer;
+    background: none;
+    border: none;
+    z-index: 1001;
+    transition: opacity 0.2s;
+}
+
+.lightbox-close:hover {
+    opacity: 0.7;
+}
+
+.lightbox-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 28px;
+    color: #fff;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 15px;
+    z-index: 1001;
+    transition: opacity 0.2s;
+}
+
+.lightbox-nav:hover {
+    opacity: 0.7;
+}
+
+.lightbox-prev {
+    left: 20px;
+}
+
+.lightbox-next {
+    right: 20px;
+}
+
+/* Hide scrollbar */
+.gallery::-webkit-scrollbar {
+    width: 0;
+}
